@@ -93,10 +93,6 @@ pytest
 - Unified AI adoption post: https://www.linkedin.com/posts/exadel_case-study-unifying-ai-adoption-at-global-activity-7409204937613746176-cLmp
 - Agentic SDLC post: https://www.linkedin.com/posts/exadel_agentic-ai-across-the-software-development-activity-7465385052172996609-mmM8
 
-## CV wording
-
-See [docs/CV_WORDING.md](docs/CV_WORDING.md) for a detailed and concise version.
-
 ## Portfolio positioning
 
 Present this as a commercial transformation prototype, not simply a social-media dashboard. It demonstrates research, data modelling, business-case thinking, customer-journey analysis, dashboard prototyping and evidence-led recommendations.
